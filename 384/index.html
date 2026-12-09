@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="384：一条穿越三千年的数学隧道。互动探索六维超立方体、拉马努金图、四元数、离散不确定性、河图洛书与易学。">
+<title>384 · 一条穿越三千年的数学隧道</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="noise"></div>
+<header class="nav">
+ <a class="logo" href="#home"><b>384</b><span>THE MATHEMATICAL TUNNEL</span></a>
+ <nav><a href="#prologue">序章</a><a href="#bridge1">四座桥</a><a href="#lab">交互实验室</a><a href="#ending">结尾</a></nav>
+ <a class="nav-action" href="../index.html">返回玄数之源 ↗</a>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="hero-grid"></div><div class="hero-halo"></div>
+ <div class="hero-inner">
+  <div class="eyebrow"><i></i> AN INTERACTIVE MATHEMATICAL JOURNEY</div>
+  <div class="hero-number">384</div>
+  <h1>一条穿越三千年的<br><em>数学隧道</em></h1>
+  <p>三百八十四句话。三百八十四条有向边。<br>还有一座印度神庙里，三百八十四种完美的幻方。</p>
+  <a href="#prologue" class="hero-enter"><span>沿着数字，进入隧道</span><b>↓</b></a>
+ </div>
+ <div class="hero-aside">64 STATES<br>× 6 TRANSITIONS<br>= 384 DIRECTED EDGES</div>
+ <div class="hero-foot"><span>GEOMETRY · NUMBER THEORY · YIJING · AI</span><span>SCROLL TO EXPLORE</span></div>
+</section>
+
+<section class="prologue section" id="prologue">
+ <div class="section-label">PROLOGUE / 序章</div>
+ <div class="prologue-layout">
+  <div><div class="chapter-kicker">THE NUMBER THAT REPEATS</div><h2>撞数字了？<br><em>还是有一条隧道？</em></h2></div>
+  <div class="prologue-text">
+   <p class="narrative">三千年前，有人写下了三百八十四句话。三千年后，数学家在一个六维立方体上数边，不多不少，也是三百八十四条。一千年前，印度一座神庙的门廊上刻着一个四乘四的幻方，和它同样完美的幻方，总数还是三百八十四。撞数字了？还是说有一条隐藏的隧道，把它们连在了一起？</p>
+   <p class="narrative">今天，我们就钻进这条隧道走一趟。路上要过四座桥。</p>
+   <div class="three-numbers"><div><strong>384</strong><small>《周易》六十四卦 × 六爻</small></div><div><strong>384</strong><small>六维超立方体的有向边</small></div><div><strong>384</strong><small>四阶泛对角幻方的计数</small></div></div>
+   <div class="caution"><b>先把边界说清楚</b><p>三个“384”来自不同的数学与文化对象。数量相同是一个值得探索的线索，但不能单凭相同数字推断它们存在历史联系或数学同构。接下来的旅程会同时展示吸引人的类比和必须核验的证明。</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="bridge bridge-one" id="bridge1">
+ <div class="section"><div class="section-label">BRIDGE 01 / SPACE & GEOMETRY</div>
+ <div class="bridge-head"><div><span class="bridge-number">01</span><h2>平坦的局部，<br><em>弯曲的整体</em></h2></div><p class="bridge-summary">从地球曲率到双曲几何，再到无限分叉的树。我们先改变对“空间”的直觉。</p></div>
+ <div class="story-columns">
+  <div class="story-body">
+   <p class="narrative">先说一个错觉。站在操场上，你会觉得大地是平的。可远去的船，总是船身先不见，桅杆最后才沉到海平线下。地球是圆的，只是你脚下这一小块弯得几乎看不出来。数学家管这叫“局部平坦”。再弯的东西，凑近了看，都像一张平纸。</p>
+   <p class="narrative">1829年，喀山，罗巴切夫斯基发表了一种离经叛道的几何。三角形的内角和小于一百八十度。几乎同时，匈牙利青年鲍耶写信给父亲：“我从虚无中创造了一个奇异的新宇宙。”这就是双曲空间。它像生菜叶，像珊瑚的褶边。越往外，地盘长得越快，快到平面根本铺不下。</p>
+   <p class="narrative">1981年前后，格罗莫夫让一把“形状之尺”大放异彩。他能量出两个空间到底有多像。拿它去量双曲空间，把镜头不断拉近，曲率被一点点稀释，趋向于零。最后，局部和平直的欧式空间，几乎分不出差别。</p>
+   <p class="narrative">第一座桥：我们以为的平，可能只是一个更大的弯在近处的样子。今天的计算机、神经网络，都在“平”的数组里算账。它们脚下会不会也踩着一个看不见的弯曲世界？</p>
+   <div class="editor-note"><b>核验提示 · 局部平坦与“形状之尺”</b><p>光滑黎曼流形在足够小的尺度上可由切空间近似，曲率效应随尺度缩小而减弱；但这不等于所有双曲空间在任意意义下都“变成欧氏空间”。Gromov–Hausdorff 距离是比较度量空间的一种工具，原文把它简化成单一“形状之尺”是叙事表达，不是严格定义。</p></div>
+  </div>
+  <div class="visual-card"><div class="visual-title">CURVATURE / 曲率直觉</div><div class="curvature-demo"><div class="curv-surface plane"><span>平直</span></div><div class="curv-surface sphere"><span>正曲率</span></div><div class="curv-surface saddle"><span>负曲率</span></div></div><div class="visual-caption">同一个小区域，放大后会显得近似平直</div><div class="scale-control"><label for="zoom">观察尺度</label><input id="zoom" type="range" min="1" max="100" value="30"><span id="zoomValue">30%</span></div></div>
+ </div>
+ <div class="tree-row">
+  <div class="tree-visual"><svg id="treeSvg" viewBox="0 0 540 310" aria-label="六正则树的前几层示意图"></svg><div class="tree-count"><strong>6 × 5⁹</strong><span>第十圈 = 11,718,750 个节点</span></div></div>
+  <div class="tree-copy"><p class="mini-label">THE INFINITE 6-REGULAR TREE</p><h3>一棵永远不会<br>绕回原地的树</h3>
+   <p class="narrative">双曲空间有个近亲，一棵无限分叉的树。每个路口6条路，一条来路，五条新路。第一圈6个路口，到第十圈就超过一千一百万个。在这棵树上，你永远绕不回原地。它是“最不堵车”的路网，一个理想的极限。</p>
+   <div class="math-callout"><span>第 r 圈节点数</span><strong>6 · 5<sup>r−1</sup></strong><small>从根节点向外扩展的 6 正则树</small></div>
+  </div>
+ </div>
+ </div>
+</section>
+
+<section class="bridge bridge-two" id="bridge2">
+ <div class="section"><div class="section-label">BRIDGE 02 / NUMBER THEORY & NETWORKS</div>
+ <div class="bridge-head"><div><span class="bridge-number">02</span><h2>数论与弯曲空间<br><em>如何生成最好的网络</em></h2></div><p class="bridge-summary">从拉马努金的出租车故事，走向图的谱、四元数和有限网络。</p></div>
+ <div class="story-columns">
+  <div class="story-body">
+   <p class="narrative">1913年，印度马德拉斯港务局一个小职员给剑桥的哈代寄去一封信。里面塞满了谁也没见过的公式。哈代后来说，这些公式一定是真的，因为没有人有那么大的想象力，能把它们凭空编出来。有一回哈代去医院看他，随口说：“我坐的出租车号码是一千七百二十九，真是一个无聊的数。”他立刻答道：“不，它很有趣！它是能用两种方式写成两个立方数之和的最小的数。”</p>
+   <p class="narrative">这位小职员叫拉马努金。只活了三十二岁。他留下的一个大猜想，直到一九七四年才被德利涅证明。一九八八年，卢博茨基、菲利普斯、萨纳克和苏联的马古利斯各自借着这一成果，造出了一种最好的网络。什么叫最好？想象一座城，每个地铁站只准修六条线。怎么连消息才传得最快？左边挨家挨户连成一个大圈，右边精心打乱的连法。同样从一个站放出消息，左边一圈一圈慢慢爬，右边三四步就传遍了全城。数学家看网络的振动谱，除掉平凡的最大值，其余振动都不超过二倍根号五，约等于四点四七。就叫拉马努金图。这条线不是拍脑袋定的，它正是那棵无限树的谱半径。有限的网络，最好也就和无限的树一样好。可这么好的网络，到底怎么造？答案，在另一座桥上。</p>
+   <div class="editor-note"><b>核验提示 · 拉马努金图</b><p>1988年 Lubotzky、Phillips、Sarnak 的经典论文构造了显式正则 Cayley 图。对 6 正则图，非平凡特征值需满足 |λ| ≤ 2√5 ≈ 4.472。拉马努金图是谱意义上的极优扩张图，不应简单等同于“任何消息都三四步传遍”；实际传播步数还取决于图的顶点数、直径和具体构造。德利涅证明的是 Ramanujan–Petersson 猜想的相关情形，不宜笼统说成“拉马努金留下的一个大猜想”而不说明对象。</p></div>
+   <p class="narrative">1843年十月十六日，都柏林，哈密顿散步经过布鲁姆桥。灵光一闪，把一串式子刻在了桥石上。i平方=j平方=k平方=ijk=-1。四元数从此诞生。今天的游戏引擎、卫星姿态，都靠它转身。从中抽出六个：一加减二i，一加减二j，一加减二k。它们的范数都是1的平方+2的平方=5。每一个都是让地球一绕x,y,z轴转约一百二十六点八七度。把这六种转法随意串起来去转一个点，转得越多，点撒得越匀，最后不偏不倚地铺满整个球面。更妙的是，这些转法串成的路从来不会重复。它们恰好长成了那棵六分岔的无限树。</p>
+   <p class="narrative">第二座桥：数论与弯曲空间的秩序，被投影成了离散世界里最好的网络。</p>
+   <div class="editor-note"><b>核验提示 · 四元数的两个细节</b><p>Hamilton 于 1843 年 10 月 16 日在都柏林经过 Brougham Bridge 时想到四元数基本关系。六个整数四元数 1±2i、1±2j、1±2k 的范数平方为 5；归一化后才是单位四元数。其共轭作用对应约 126.87° 的三维旋转。要证明生成的群是自由群、轨道在球面稠密，必须指定作用、商去中心元素的方式及相关定理，不能只由“六个转法”直接推出。</p></div>
+  </div>
+  <div class="visual-card spectrum-card"><div class="visual-title">SPECTRAL GAP / 谱间隙</div><div class="spectrum-bars"><div class="bar-wrap"><div class="bar bar-cycle"></div><span>规则环形网络</span></div><div class="bar-wrap"><div class="bar bar-expander"></div><span>优良扩张网络</span></div></div><div class="bound"><small>6-REGULAR RAMANUJAN BOUND</small><strong>2√(6−1) = 4.472</strong><span>非平凡特征值的绝对值上界</span></div><div class="visual-caption">示意图：谱间隙越大，随机游走通常越快混合</div></div>
+ </div>
+ </div>
+</section>
+
+<section class="bridge bridge-three" id="bridge3">
+ <div class="section"><div class="section-label">BRIDGE 03 / QUATERNIONS TO 64 STATES</div>
+ <div class="bridge-head"><div><span class="bridge-number">03</span><h2>把无限的树折小<br><em>得到64个状态</em></h2></div><p class="bridge-summary">模运算、格雷码、阴阳爻，以及六维超立方体的邻接结构。</p></div>
+ <div class="story-columns">
+  <div class="story-body">
+   <p class="narrative">无限的树太大了。能不能把它折小一点？数学家的折纸术叫“曲模”。就像看钟表，十三点就是一点。把那六种转法放进模八的钟表里。奇迹出现了。原本先转谁后转谁，结果全然不同。现在却可以随便交换次序，而且每一种转满四次，就回到原样。于是整棵无限的树被一层层折叠起来，变成了一个四乘四乘四的环形魔方。六十四个格子，每隔六个邻居。从一面走出去会从对面走回来。</p>
+   <p class="narrative">64这个数眼熟吗？一七零一年，在中国的传教士白晋给莱布尼茨寄去一张邵雍的先天图。莱布尼茨惊喜地发现，从坤到乾，六十四卦恰好就是二进制的。从全零到全一。不过我们要的不是普通二进制，而是一种更省力的数法。先看一个古老的中国玩具——九连环。九连环每次只能动一个环。一八七二年法国人格罗发现，解环的步骤恰好对应一种每次只改一位的编码。一九四七年贝尔实验室的格雷为了让电子读数不出错，把它申请了专利。从此它叫格雷码。用格雷码数到四：全零，零一，一一，一零，又回到全零。每一步只变一位。换成阴阳爻：太阴，少阳，太阳，少阴，又回到太阴。这不正是易学里四象的消长之轮吗？给魔方的三根轴都装上这只轮子。每个格子就拥有了六位阴阳，一个六爻卦。四乘四乘四等于六十四，也就是二的六次方。</p>
+   <p class="narrative">三维的环形魔方和六维的超立方体原来是同一个东西，只是换了件衣服。沿任何一根轴走一格，恰好只变一爻。一爻动就是走一步。再沿体对角线走一圈：坤未济，乾既济，回到坤。周易开篇的乾坤与压轴的既济未济竟然排在同一条对角线上。四点等分还剩一个问题：为什么偏偏是六爻？n维超立方体想当“最好的网络”，必须满足一个不等式：n-2 <= 2/sqrt(n-1)。n等于6，4<=4.47，过关。n等于7，5>4.90，出局。六维是超立方体家族最后一个“拉玛努金图”。</p>
+   <div class="editor-note critical"><b>关键数学校正 · 不要把两个图混为一谈</b><p>六维超立方体 Q₆ 是 64 个六位二进制串组成的图，两个节点恰好相差一位时相连。三维四阶环面图 C₄ □ C₄ □ C₄ 也有 64 个节点、每点 6 个邻居，但其邻接结构并不因此与 Q₆ 同构。相同的顶点数和度数不足以证明图同构；必须给出保持邻接关系的双射。原文“只是换了件衣服”需要独立证明，目前不能当作已证事实。</p></div>
+   <div class="editor-note"><b>不等式校正</b><p>超立方体 Qₙ 的非平凡特征值最大绝对值为 n−2。Ramanujan 条件为 n−2 ≤ 2√(n−1)，不是 2/√(n−1)。n=6 时 4≤2√5≈4.472；n=7 时 5&gt;2√6≈4.899。因此 Q₆ 是超立方体图家族中最后一个满足该谱条件的成员。</p></div>
+  </div>
+  <div class="visual-card cube-card"><div class="visual-title">THE SIX-CUBE / 六维状态空间</div><div class="cube-illustration"><div class="cube-layer back"></div><div class="cube-layer front"></div><div class="cube-links"></div><div class="cube-core">2⁶<br><b>64</b></div></div><div class="cube-equation"><b>64 × 6 = 384</b><span>有向转移</span></div><div class="visual-caption">每个状态有六种单比特翻转方式</div></div>
+ </div>
+ <div class="gray-lab">
+  <div><p class="mini-label">GRAY CODE / 格雷码实验</p><h3>每一步，只改变<br><em>一个位置</em></h3><p>拖动步数，观察二进制格雷码如何沿着四个状态循环。这里用两位格雷码展示最小例子。</p></div>
+  <div class="gray-widget"><div class="gray-readout"><small>STEP</small><strong id="grayStep">00</strong><small>GRAY CODE</small><strong id="grayCode">00</strong></div><div class="gray-cells" id="grayCells"><button>00</button><button>01</button><button>11</button><button>10</button></div><input id="graySlider" type="range" min="0" max="3" value="0"><div class="gray-controls"><button id="grayPrev">← 上一步</button><button id="grayNext">下一步 →</button></div><p id="grayChange">当前状态：00</p></div>
+ </div>
+ </div>
+</section>
+
+<section class="lab-section" id="lab">
+ <div class="section"><div class="section-label">INTERACTIVE LAB / 交互实验室</div><div class="lab-heading"><h2>把数学结构<br><em>亲手走一遍</em></h2><p>以下模型不是装饰图。你可以改变状态、观察邻居、计算变换，并检查哪些结论真正由定义推出。</p></div>
+ <div class="hypercube-lab">
+  <div class="lab-title"><span>01 / Q₆ HYPERCUBE</span><span>64 VERTICES · 192 EDGES · 384 DIRECTED ARCS</span></div>
+  <div class="hypercube-layout">
+   <div class="graph-stage"><svg id="q6Graph" viewBox="0 0 720 520" aria-label="Q6的64个节点图"></svg><div class="graph-key"><span><i class="key-current"></i>当前状态</span><span><i class="key-neighbor"></i>一步可达</span><span><i class="key-other"></i>其他节点</span></div></div>
+   <aside class="state-console"><small>CURRENT HEXAGRAM STATE</small><div class="binary" id="binary">000000</div><div class="line-stack" id="lineStack"></div><p class="line-order">从下往上：初爻 → 上爻<br>0 阴爻 / 1 阳爻</p><div class="console-rule"></div><small>FLIP ONE LINE / 翻转一爻</small><div class="neighbor-buttons" id="neighbors"></div><button class="random-state" id="randomState">随机状态 ↗</button></aside>
+  </div>
+  <div class="count-proof"><div><b>64</b><span>个顶点</span></div><div><b>6</b><span>每个顶点的度数</span></div><div><b>192</b><span>条无向边</span></div><div><b>384</b><span>条有向边</span></div><p>握手定理：所有顶点度数之和为 64×6=384；每条无向边在度数总和中被计算两次，所以无向边数为192。</p></div>
+ </div>
+
+ <div class="lab-duo">
+  <div class="mini-lab">
+   <div class="lab-title"><span>02 / WALSH–FOURIER</span><span>DISCRETE UNCERTAINTY</span></div>
+   <h3>空间支撑与频谱支撑</h3>
+   <p>在有限群 G=(Z₂)⁶ 上，Donoho–Stark 支撑不确定性原理给出：非零函数 f 满足 |supp(f)|·|supp( f̂ )| ≥ |G|=64。</p>
+   <div class="uncertainty-bars"><div><label>空间支撑 <b id="spaceSupport">8</b></label><input id="spaceRange" type="range" min="1" max="64" value="8"></div><div><label>理论频谱下界 <b id="freqLower">8</b></label><div class="bar-track"><i id="freqBar"></i></div></div></div>
+   <div class="uncertainty-equation" id="uncertaintyEquation">8 × 8 ≥ 64</div>
+   <small class="lab-footnote">滑杆显示不确定性不等式给出的频谱支撑下界 ceil(64/s)。这不是在构造任意指定支撑大小的实际函数。</small>
+  </div>
+  <div class="mini-lab">
+   <div class="lab-title"><span>03 / MAGIC SQUARE</span><span>KHAJURAHO · INDIA</span></div>
+   <h3>四阶“最完美”幻方</h3>
+   <p>这座神庙门廊上的著名四阶幻方，使用1到16，每行、每列、两条主对角线和特定的2×2子方块都呈现规律。</p>
+   <div class="magic-grid" id="magicGrid"></div>
+   <div class="magic-info"><strong id="magicSum">34</strong><span id="magicLabel">每一行的和</span></div>
+   <div class="magic-controls"><button data-mode="row" class="active">行</button><button data-mode="col">列</button><button data-mode="diag">对角线</button><button data-mode="block">2×2</button></div>
+   <small class="lab-footnote">384的计数常见于四阶泛对角幻方（pandiagonal magic squares）的分类。它不是“所有四阶普通幻方”的总数；不同的“完美”定义要分清。</small>
+  </div>
+ </div>
+
+ <div class="lab-duo">
+  <div class="mini-lab">
+   <div class="lab-title"><span>04 / QUATERNION ROTATION</span><span>UNIT QUATERNIONS</span></div>
+   <h3>四元数如何表示旋转</h3>
+   <p>单位四元数可表示三维旋转。对纯虚单位轴 u，旋转角 θ 对应 q=cos(θ/2)+u·sin(θ/2)。</p>
+   <div class="rotation-demo"><div class="rotation-sphere"><div class="rotation-axis"></div><div class="rotation-point" id="rotationPoint"></div></div><div class="rotation-controls"><label>旋转角 <b id="angleValue">126.87°</b></label><input id="angleRange" type="range" min="0" max="360" value="126.87" step="0.01"><p id="quatFormula">q = cos(θ/2) + i sin(θ/2)</p></div></div>
+   <small class="lab-footnote">原文所列 1±2i 等四元数范数为 √5，并非单位四元数；需除以 √5 归一化后，才可直接作为单位四元数旋转。</small>
+  </div>
+  <div class="mini-lab">
+   <div class="lab-title"><span>05 / THREE-STATE HYPERCUBE</span><span>TAI XUAN · 3⁴</span></div>
+   <h3>三进制状态空间</h3>
+   <p>太玄的三值符号可以启发三进制状态模型。这里展示四个三值位置构成的 3⁴=81 种状态，以及 Hamming 图的邻接。</p>
+   <div class="ternary-widget"><div class="ternary-count"><strong id="ternaryNumber">0000</strong><span id="ternaryDecimal">状态编号 0 / 81</span></div><div class="ternary-bits" id="ternaryBits"><button>0</button><button>0</button><button>0</button><button>0</button></div><div class="ternary-neighbors" id="ternaryNeighbors"></div><button class="ternary-random" id="ternaryRandom">随机生成状态 ↗</button></div>
+   <small class="lab-footnote">三值四位 Hamming 图的顶点数为81，每个顶点有4×2=8个邻居。是否满足 Ramanujan 谱界，需要按相应图的特征值条件单独验证。</small>
+  </div>
+ </div>
+</div>
+</section>
+
+<section class="bridge bridge-four" id="bridge4">
+ <div class="section"><div class="section-label">BRIDGE 04 / FOURIER · YIJING · MAGIC</div>
+ <div class="bridge-head"><div><span class="bridge-number">04</span><h2>数学骨架与经文<br><em>能否严丝合缝？</em></h2></div><p class="bridge-summary">从离散不确定性原理，到六爻变化，再到河图洛书与幻方。</p></div>
+ <div class="story-columns">
+  <div class="story-body">
+   <p class="narrative">一九二七年，海森堡说一个粒子的位置和动量没法同时测准。其实不只是粒子，任何信号都一样。在空间里挤得越紧，在频率里就摊得越开。就像捏气球，捏住这头那头就鼓起来。一九八九年，多诺霍和斯塔克把这条规矩搬进了离散世界。在64卦组成的空间里，空间占的格数乘以频谱占的格数不小于64。只占一格，频谱就得铺满64格。占满64格，频谱就只剩一格。两边能不能一样省？能，各占八格。八乘八等于64，刚好卡在底线上。这八格正是八卦重叠而成。八卦相重，恰好站在了测不准原理的平衡点上。</p>
+   <p class="narrative">而要是占三格、五格、七格这种奇数，频谱必定铺满全部64格。想省也省不下来。像八卦这样两边一模一样的最省结构，一共只有十五种，恰好对应六爻两两配对的十五种方式。它们有个共同点：乾和坤一定同时在场，一个都不能少。古人说孤阴不生，独阳不长。</p>
+   <div class="editor-note critical"><b>关键数学校正 · 不确定性原理的条件</b><p>Donoho–Stark 定理对有限阿贝尔群 G 给出 |supp(f)|·|supp(f̂)|≥|G|。但“奇数个位置必然让频谱铺满64格”并非该不等式单独推出；若 f 是某个子集的指示函数，奇数项的 Walsh 和为奇数、不会为零，才可得到全频谱非零这一特殊结论。“十五种平衡结构”也需要给出明确对象、等价关系和计数证明，不能直接由不确定性不等式推出。</p></div>
+   <p class="narrative">现在把64个格子换成64卦。每一卦都有六条出路：变初爻、变二爻……一直到变上爻。64×6=384条有方向的路。而易经恰好写了384条爻辞。系辞说道有变动，故曰爻。爻不是站着的点，而是要走的路。就拿乾卦来说，从乾出发，六条路通向六个邻居。每条路上都写着一句话。变初爻到始潜龙勿用，变二爻到同人见龙在田，变三爻到履君子终日前乾，变四爻到小畜或跃在渊，变五爻到大有飞龙在天，变上爻到姤亢龙有悔。一条龙从前到渐到夬到飞再到姤，六句话，像给每一步行动写下的评语。</p>
+   <div class="editor-note critical"><b>关键文本校正 · 乾卦的六个单爻邻居</b><p>若按初爻至上爻翻转，乾卦对应的邻卦依次是：姤、同人、履、小畜、大有、夬。原文把上爻变化写成姤，应为夬。潜龙勿用、见龙在田等是乾卦自身的爻辞，不是邻卦名称；网页会将“变化后到达的卦”和“出发卦所对应的爻辞”分开显示。</p></div>
+   <p class="narrative">王弼说卦以存时，爻以示变。卦是你身处的局面，爻是你迈出的那一步。这很像今天人工智能里的状态动作价值表。不止看你站在哪，更看你在哪怎么走。其辞又说兼三才而两之，故六。六爻不是六个散兵，而是天地人三才，每才两爻。初二爻为人，三四爻为人，五上爻为天。恰好就是环形魔方的三根轴。连天在上都对得上。古人手里同时握着64的两种拆法：八乘八上下两卦，四乘四乘四天地人三才。它们正是这个数学骨架的两副面孔。</p>
+   <div class="editor-note"><b>文本校正 · 三才配位</b><p>“兼三才而两之，故六”是《系辞》中的说法。常见的爻位解释将初、二爻配地，三、四爻配人，五、上爻配天；原文“初二爻为人，三四爻为人”明显有重复笔误。不同注家解释仍需注明出处。</p></div>
+   <p class="narrative">第四座桥：数学的骨架，与经文自带的坐标系严丝合缝。</p>
+  </div>
+  <div class="visual-card uncertainty-card"><div class="visual-title">UNCERTAINTY / 不确定性</div><div class="balloon"><div class="balloon-inner"></div></div><div class="uncertainty-caption"><span>空间集中</span><i>⇄</i><span>频谱扩散</span></div><div class="visual-caption">一种表示越集中，另一种表示通常越分散</div></div>
+ </div>
+ <div class="magic-history">
+  <div class="magic-history-copy"><p class="mini-label">THE MAGIC SQUARES</p><h3>河图、洛书，<br>以及384的另一条线索</h3>
+   <p class="narrative">易经不是一座孤岛。它身后站着一整个数术家族。传说大禹治水时落水中浮出一只神龟，背上有九个数。这就是洛书。横竖斜八条线，每条加起来都是十五。三阶幻方一共只有八个，全是同一个转来转去。翻来翻去，在模三的算术里，它们各个都是最简单的线性变换。再看河图。一六居北，二七居南，三八居东，四九居西，五十居中。生数加五就是成数。天数二十五，地数三十，合五十有五。用数学的话说，模十等于模二乘模五。西汉末年杨雄仿易作太玄，用三种画叠成四重，得三的四次方等于八十一首。巧的是，三进制家族的最好网络资格也恰好止步于第四重，八十一首。再多一重就出局。</p>
+   <p class="narrative">再回到那座印度神庙。那个四乘四幻方的秘密是：任何一个二乘二的小方块，加起来都是三十四。把一到六十四填进六十四卦，能不能让立方体上每个小方格的四个数加起来都是130？能，一共恰好322,560种填法。其中46,080种一一对应着四乘四乘四的最完美魔方。二零二六年菲尔兹奖得主巴尔加瓦证明，这种面面俱到的魔方，每个维度都存在，而且在对称意义下只有一种。</p>
+   <div class="editor-note critical"><b>重要年份校正 · Bhargava</b><p>Manjul Bhargava 获得的是2014年菲尔兹奖，不是2026年。2026年9月，他发布了关于 magic-faced hypercubes 的新预印本，讨论了各维度的存在性、在自然对称变换下的唯一性，以及 Khajuraho 最完美幻方的推广。把“2026年菲尔兹奖得主”改为“2014年菲尔兹奖得主、2026年发表相关新结果的数学家”更准确。322,560 与46,080的计数需要对照论文中的具体定义和等价关系再引用。</p></div>
+  </div>
+  <div class="visual-card khajuraho-card"><div class="visual-title">KHAJURAHO · 4 × 4 MOST-PERFECT SQUARE</div><div class="temple-square" id="templeSquare"></div><div class="square-caption"><b>34</b><span>每个2×2子方块之和</span></div><div class="visual-caption">印度卡朱拉霍帕尔什瓦纳特耆那教寺庙门廊上的著名数字方阵</div></div>
+ </div>
+ <div class="story-body final-order">
+  <p class="narrative">最后看六十四卦怎么排队。把相邻两卦相差的爻数加起来，叫总步长。格雷序最省，63步，一步不多。京房八宫93步。先天序120步。通行本211步。通行本多走的路几乎全来自一条老规矩：两两成对，非复即变。</p>
+  <div class="editor-note"><b>核验提示 · 卦序步长</b><p>“63、93、120、211”取决于采用哪一种卦序、如何定义相邻、是否按六位编码计算 Hamming 距离，以及先天序、京房八宫的具体排列版本。网页先保留为原文提出的数据，标注为待复算项目；后续应公开64卦序列和计算脚本，确保任何人都能复核。</p></div>
+ </div>
+ </div>
+</section>
+
+<section class="ending section" id="ending">
+ <div class="section-label">EPILOGUE / 结尾</div>
+ <div class="ending-title"><p class="mini-label">THE TUNNEL CONNECTS</p><h2>数字相同，<br>不等于结构相同。<br><em>但值得继续追问。</em></h2></div>
+ <div class="ending-copy">
+  <p class="narrative">回头看，我们走过的路是这样的：平坦的局部，弯曲的整体。最好的网络，64格的立方体，384条爻辞。前三座桥立在数学史上已被证明的定理之上。第四座桥是一种严丝合缝的读法与对照。当然，数字相同，不等于结构相同。好的数学家总是先查同构，再谈缘分。但当一种三千年前的写法，恰好容得下现代数学里最好的骨架，这件事本身就值得我们停下来多看一眼。今天造人工智能的人也在问：信息怎样流动才能不堵、不偏、不走样？这条又老又新的隧道也许能给一点启发。易有太极，是生两仪，两仪生四象，四象生八卦。一、二、四、八。一阴一阳之间，皆是数。</p>
+  <div class="ending-equation"><span>1</span><i>→</i><span>2</span><i>→</i><span>4</span><i>→</i><span>8</span><i>→</i><strong>64</strong><i>→</i><strong>384</strong></div>
+ </div>
+ <div class="final-question">你看到的是一个巧合，还是一个值得继续研究的结构问题？</div>
+</section>
+
+<section class="sources section">
+ <div class="section-label">FURTHER READING / 参考资料</div><h2>沿着证据，<em>继续走下去</em></h2>
+ <div class="source-list">
+  <a href="https://doi.org/10.1007/BF02126799" target="_blank" rel="noopener"><b>Lubotzky, Phillips & Sarnak (1988)</b><span>Ramanujan graphs · Combinatorica</span><i>↗</i></a>
+  <a href="https://www.mathunion.org/imu-awards/fields-medal" target="_blank" rel="noopener"><b>International Mathematical Union</b><span>Fields Medalists · 2014 and 2026 lists</span><i>↗</i></a>
+  <a href="https://arxiv.org/abs/2609.26762" target="_blank" rel="noopener"><b>Manjul Bhargava (2026)</b><span>The existence and uniqueness of magic-faced hypercubes</span><i>↗</i></a>
+  <a href="https://ywigderson.math.ethz.ch/math/static/Uncertainty.pdf" target="_blank" rel="noopener"><b>Donoho–Stark uncertainty principle</b><span>Finite-group Fourier uncertainty overview</span><i>↗</i></a>
+  <a href="https://mathworld.wolfram.com/HypercubeGraph.html" target="_blank" rel="noopener"><b>Wolfram MathWorld</b><span>Hypercube Graph · Qₙ definition and edge count</span><i>↗</i></a>
+  <a href="https://www.maynoothuniversity.ie/mathematics-and-statistics/news/following-hamiltons-footsteps-mu-mathematical-tradition" target="_blank" rel="noopener"><b>Maynooth University</b><span>Hamilton and the discovery of quaternions</span><i>↗</i></a>
+  <a href="https://www.ashoka.edu.in/static/doc_uploads/file_1612345644.pdf" target="_blank" rel="noopener"><b>K. Ramasubramanian</b><span>Nārāyaṇa Paṇḍita’s Turagagati Method for 4×4 Pandiagonal Magic Squares</span><i>↗</i></a>
+ </div>
+ <p class="source-note">说明：页面保留了原始叙事文案，并在关键争议处添加核验说明。引用链接用于进一步查证；部分关于卦序、模8四元数商结构及特殊计数的论断仍需要原始构造或完整证明。</p>
+</section>
+</main>
+<footer><div class="footer-logo">384 <span>THE MATHEMATICAL TUNNEL</span></div><p>一条关于空间、网络、状态与变化的交互式探索。</p><a href="#home">返回起点 ↑</a></footer>
+<script src="script.js"></script>
+</body></html>
